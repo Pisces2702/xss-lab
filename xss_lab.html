@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>XSS Security Lab</title>
+</head>
+<body>
+    <h1>Welcome</h1>
+    <h2>Security Testing Page</h2>
+    <p>Stored XSS Demonstration</p>
+    <p id="status">Waiting for interaction...</p>
+
+    <button onclick="recordVisit()">
+        Start Test
+    </button>
+
+    <script>
+        function recordVisit() {
+            document.getElementById("status").textContent =
+                "Test interaction recorded.";
+
+            console.log("Consent-based test interaction");
+        }
+    </script>
+</body>
+</html>
